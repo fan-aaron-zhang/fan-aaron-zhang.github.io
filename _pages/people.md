@@ -16,9 +16,9 @@ nav_order: 7
 |PhD researchers | | | 
 | | | | 
 |**2022-now**| 	[Ho Man Kwan](https://scholar.google.co.in/citations?user=xNwKDN8AAAAJ&hl) 		|with [Prof. David Bull](https://david-bull.github.io)|
-|**2023-now**| 	[Crispian Morris](https://scholar.google.co.uk/citations?user=sX9B2lUAAAAJ&hl) 	|with [Dr. Pui Anantrasirichai](https://pui-nantheera.github.io) and [Prof. David Bull](https://david-bull.github.io) |
+|**2023-now**| 	[Crispian Morris](https://scholar.google.co.uk/citations?user=sX9B2lUAAAAJ&hl) 	|with [Prof. Pui Anantrasirichai](https://pui-nantheera.github.io) and [Prof. David Bull](https://david-bull.github.io) |
 |**2023-now**| 	[Siyue Teng](https://research-information.bris.ac.uk/en/persons/siyue-teng) 	|main supervisor, with [Prof. David Bull](https://david-bull.github.io)|
-|**2024-now**| 	[Haoran Wang](https://scholar.google.co.uk/citations?user=sX9B2lUAAAAJ&hl)		|with [Dr. Pui Anantrasirichai](https://pui-nantheera.github.io)||
+|**2024-now**| 	[Haoran Wang](https://scholar.google.co.uk/citations?user=sX9B2lUAAAAJ&hl)		|with [Prof. Pui Anantrasirichai](https://pui-nantheera.github.io)||
 |**2024-now**| 	[Tianhao (Jasmine) Peng](https://jasminepp.github.io) 							|main supervisor, with [Prof. David Bull](https://david-bull.github.io)|
 |**2024-now**| 	[Robbie Hamilton](https://robham99.github.io/) 									|with [Prof. David Bull](https://david-bull.github.io)|
 |**2024-now**| 	[Xinyi Zheng](https://scholar.google.com/citations?user=ml0zo88AAAAJ&hl) 		|with [Dr. Shawn Shen](https://shawnshenjx.github.io)|
