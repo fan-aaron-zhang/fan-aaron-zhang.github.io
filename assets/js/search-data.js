@@ -166,6 +166,9 @@ ninja.data = [{
           section: "News",},{id: "news-three-papers-were-accepted-by-wacv-2027-hive-vqa-s-nvrc-and-spatialmem",
           title: 'Three papers were accepted by WACV 2027: HiVE-VQA, S-NVRC and SpatialMem.',
           description: "",
+          section: "News",},{id: "news-gsrc-has-been-accepted-by-iclr-2027",
+          title: 'GSRC has been accepted by ICLR 2027.',
+          description: "",
           section: "News",},{
         id: 'social-dblp',
         title: 'DBLP',
